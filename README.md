@@ -4,7 +4,7 @@
 </p>
 
 ## Собственные проекты
-
+- [Rocket.Chat Markdown+](https://github.com/vgy789/rocket-chat-markdown-plus): добавляет цветные блоки в сообщениях в Rocket.Chat.
 - [doorDuck](https://github.com/vgy789/doorDuck): виджет с QR-пропуском в здания Школы 21 для Android и iOS.
 - [NoemX21 Bot](https://github.com/vgy789/NoemX21-bot): Telegram-бот для статистики, peer review, переговорных и библиотеки сообщества Школы 21.
 - [RozaVetrov Progress](https://github.com/vgy789/RozaVetrov-Progress): WEB калькулятор грузоперевозок, PostgreSQL API и редактор тарифов на C#.
