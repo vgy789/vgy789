@@ -26,6 +26,7 @@
 
 ## Вклад в open source
 
+- [Oh My Pi](https://github.com/can1357/oh-my-pi): [исправление механизма управления контекстом ИИ-агента](https://github.com/can1357/oh-my-pi/pull/22429) — сохранение исходного задания и последующих уточнений при смене контекстного окна.
 - [Contributor Covenant](https://github.com/EthicalSource/contributor_covenant): [русский перевод версии 2.1](https://github.com/EthicalSource/contributor_covenant/pull/1448) и [перевод версии 3.0](https://github.com/EthicalSource/contributor_covenant/pull/1611).
 - [Enveloppe Locales](https://github.com/Enveloppe/locales): [полная русская локализация](https://github.com/Enveloppe/locales/pull/10) и [уточнение перевода](https://github.com/Enveloppe/locales/pull/11).
 - [Obsidian Enveloppe](https://github.com/Enveloppe/obsidian-enveloppe): [Dockerfile и обновление ссылок в документации](https://github.com/Enveloppe/obsidian-enveloppe/pull/375).
